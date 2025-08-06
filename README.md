@@ -69,8 +69,8 @@ To prevent .class files from being tracked by Git, make sure your .gitignore fil
 ## 👩‍💻Author
 
 Dharani Chandran
-https://github.com/iamdharani
-https://www.linkedin.com/in/dharanichandran77/
+🔗 GitHub: github.com/iamdharani
+🔗 LinkedIn: linkedin.com/in/dharanichandran77
 
 
 ## 📜 License
